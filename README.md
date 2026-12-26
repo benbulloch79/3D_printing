@@ -6,7 +6,7 @@ tier: reference
 owner: shared
 sensitivity: public-ok
 tags: [3d-printing, pla, bambu-lab, mathematical-art]
-timestamp: "2026-12-26T01:35:12Z"
+timestamp: "2026-12-26T02:05:00Z"
 path: 3D_printing/README.md
 url: "https://github.com/benbulloch79/3D_printing/blob/main/README.md"
 ---
@@ -19,6 +19,8 @@ url: "https://github.com/benbulloch79/3D_printing/blob/main/README.md"
 A desktop sculpture in four colors. Each of 46 paths winds up the outside and back down the inside. Pick any two and they link once. At the bottom, two patterns of plastic let a number appear and disappear as you turn the tower by hand.
 
 [**Explore the math and the hidden details**](third-shadow/FIELD-GUIDE.md) · [Bambu Studio projects](third-shadow/A1/) · [STLs in millimeters](third-shadow/print/) · [Parametric source](third-shadow/build.py)
+
+**[Try the four-prime prototype](four-primes/README.md)** · Turn a standalone dial to reveal 17, 71, 127 and 181. An interactive preview shows the mechanism before you print.
 
 ## Print the puzzle first
 
