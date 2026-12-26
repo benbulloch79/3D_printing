@@ -1,20 +1,26 @@
 ---
 type: Index
-title: "3D Printing · Third Shadow"
-description: "A rotating prime sculpture, a pocket decoder and a small lattice for the Bambu Lab A1 Combo."
+title: "3D Printing · A1 workshop and Third Shadow"
+description: "A1 reference library, filament and project guides, shared printer setup and a rotating prime sculpture."
 tier: reference
 owner: shared
 sensitivity: public-ok
-tags: [3d-printing, pla, bambu-lab, mathematical-art]
-timestamp: "2026-12-26T03:10:00Z"
+tags: [3d-printing, pla, bambu-lab, mathematical-art, reference, filament]
+timestamp: "2026-12-26T19:33:54Z"
 path: 3D_printing/README.md
 url: "https://github.com/benbulloch79/3D_printing/blob/main/README.md"
 ---
-# Third Shadow
+# Bambu Lab A1 workshop
+
+**[Open the reference library](reference/README.md)** · [Filament primer](reference/filaments.md) · [Projects by material](reference/projects.md) · [Share one printer](reference/sharing.md) · [Table stability and calibration](reference/stability.md)
 
 **[Connect the A1 on Linux Mint Cinnamon](printer/linux-mint.md)** · Install Bambu Studio, connect to the printer and check the AMS Lite.
 
 **[Set up the A1 status monitor in Codex on Windows](printer/README.md)** · Copy the first prompt into Codex on the printer PC. Bambu Studio can print the projects without MCP.
+
+For contributors, [agent instructions](AGENTS.md) cover print checks and ambitious prompting. The [local OKF profile](reference/okf-profile.md) includes a reusable YAML example.
+
+## Third Shadow
 
 **Turn the tower until its pointer meets 71. Look straight down through the white rim.**
 

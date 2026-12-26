@@ -1,4 +1,19 @@
+---
+type: Workflow
+title: "Connect the Bambu Lab A1 to Linux Mint Cinnamon"
+description: "Install Bambu Studio on Mint, choose the connection method and verify A1 and AMS Lite status without printing."
+tier: reference
+owner: shared
+sensitivity: public-ok
+tags: [3d-printing, bambu-lab, a1, linux-mint, bambu-studio]
+timestamp: "2026-12-26T19:33:54Z"
+path: 3D_printing/printer/linux-mint.md
+url: "https://github.com/benbulloch79/3D_printing/blob/main/printer/linux-mint.md"
+---
+
 # Connect the Bambu Lab A1 to Linux Mint Cinnamon
+
+[Sharing one printer across accounts and computers](../reference/sharing.md) · [Workshop library](../reference/README.md)
 
 Install **Bambu Studio** on the Mint computer and let it install the **Bambu networking plug-in**. Once you can see the A1's live temperatures and AMS Lite slots in Studio, you're connected. You can check this without starting a print.
 
@@ -31,7 +46,7 @@ Choosing the A1 profile tells Studio how to slice a model. The next step connect
 
 Open **Bambu Studio → Sign in** and use the Bambu account and region that already show the A1 in Handy. Open **Device**, expand the printer list and select the A1. Both the PC and printer need internet access for this route.
 
-If someone else manages the account, have them sign in on the trusted computer if appropriate. Don't share passwords or remove the printer from their account. If you only need to prepare a model, you can slice it without signing in and let the owner send it.
+If the printer belongs to someone else's Bambu account, leave the pairing in place. You can slice without signing in. Share the editable project with the paired user or [export a sliced plate to microSD](../reference/sharing.md#try-it-without-starting-a-job) to print independently. Keep passwords private.
 
 ### The A1 is new and has never been paired
 
