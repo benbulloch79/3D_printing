@@ -12,6 +12,8 @@ url: "https://github.com/benbulloch79/3D_printing/blob/main/README.md"
 ---
 # Third Shadow
 
+**[Connect the A1 on Linux Mint Cinnamon](printer/linux-mint.md)** · Install Bambu Studio, connect to the printer and check the AMS Lite.
+
 **[Set up the A1 status monitor in Codex on Windows](printer/README.md)** · Copy the first prompt into Codex on the printer PC. Bambu Studio can print the projects without MCP.
 
 **Turn the tower until its pointer meets 71. Look straight down through the white rim.**

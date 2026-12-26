@@ -12,6 +12,8 @@ url: "https://github.com/benbulloch79/3D_printing/blob/main/printer/README.md"
 ---
 # Check the A1 from Codex on Windows
 
+**Using Linux Mint Cinnamon?** Follow the [Bambu Studio connection guide](linux-mint.md). The PowerShell scripts below are for Windows only.
+
 Open the **3D_printing** repository in Codex on the Windows PC that runs Bambu Studio. Paste this request.
 
 > Read `printer/README.md` and set up the A1 status monitor on this Windows PC. Do the installation and Codex configuration for me. Open the private pairing prompt for me to enter the printer details. Preserve my other settings. Verify that only `get_printer_status` is available from this server and try one status check. Keep printing and device settings under my control.
