@@ -6,11 +6,13 @@ tier: reference
 owner: shared
 sensitivity: public-ok
 tags: [3d-printing, pla, bambu-lab, mathematical-art]
-timestamp: "2026-12-26T02:05:00Z"
+timestamp: "2026-12-26T03:10:00Z"
 path: 3D_printing/README.md
 url: "https://github.com/benbulloch79/3D_printing/blob/main/README.md"
 ---
 # Third Shadow
+
+**[Set up the A1 status monitor in Codex on Windows](printer/README.md)** · Copy the first prompt into Codex on the printer PC. Bambu Studio can print the projects without MCP.
 
 **Turn the tower until its pointer meets 71. Look straight down through the white rim.**
 
