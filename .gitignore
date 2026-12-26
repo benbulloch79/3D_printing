@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+*.gcode
+*.gcode.3mf
+.DS_Store
